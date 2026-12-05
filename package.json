@@ -1,18 +1,17 @@
 {
-  "name": "nodejs",
+  "name": "node-ws",
   "version": "1.0.0",
-  "description": "Thsi is a node project",
+  "description": "Node.js Server",
   "main": "index.js",
-  "author": "",
-  "repository": "",
-  "license": "MIT",
+  "author": "eooce",
+  "license": "GPL-3.0",
   "private": false,
   "scripts": {
-    "dev": "node index.js",
     "start": "node index.js"
   },
   "dependencies": {
-    "axios": "latest"
+    "ws": "^8.14.2",
+    "axios": "^1.12.2"
   },
   "engines": {
     "node": ">=14"
